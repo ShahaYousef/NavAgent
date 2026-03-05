@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Generated databases (seeded at runtime)
+data/chroma/
+data/*.db
+
+# Temporary ChromaDB test artifacts
+chroma_test_tmp/
+
+# Streamlit local config
+.streamlit/
+
+# Documentation (generated HTML diagrams)
+docs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/

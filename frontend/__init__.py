@@ -1,0 +1,1 @@
+"""NavAgent Streamlit frontend."""

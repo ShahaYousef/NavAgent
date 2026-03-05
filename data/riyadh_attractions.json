@@ -1,0 +1,1866 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-03-04",
+    "total_places": 73,
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "source": "روح السعودية / Visit Saudi",
+    "note": "Static data only. Coordinates (lat/lng) and google_place_id are resolved at seeding time via Google Places API. Dynamic data (opening_hours, rating, price_level) is always fetched live from Google Places API at runtime."
+  },
+  "places": [
+    {
+      "id": "riyadh_six_flags",
+      "name_ar": "سيكس فلاجز قديية",
+      "name_en": "Six Flags Qiddiya City",
+      "category": "entertainment",
+      "description_ar": "أول حديقة ترفيهية في سلسلة سيكس فلاجز في الشرق الأوسط، تقع في مدينة القدية بالرياض. تضم ألعابها الكثيرة وتجارب ترفيهية متنوعة تناسب جميع الأعمار.",
+      "description_en": "The first Six Flags theme park in the Middle East, located in Qiddiya City. Features thrilling rides and diverse entertainment experiences for all ages.",
+      "address": "Qiddiya, Riyadh",
+      "tags": [
+        "entertainment",
+        "thrill",
+        "family",
+        "rides",
+        "theme_park"
+      ],
+      "google_place_id": "ChIJJym1GwApLz4RbgFNec-5bv0",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.586783000000004,
+        "lng": 46.3311103
+      }
+    },
+    {
+      "id": "riyadh_taybah_markets",
+      "name_ar": "أسواق طيبة وأسواق العويس",
+      "name_en": "Taybah and Al Uwais Markets",
+      "category": "shopping",
+      "description_ar": "أسواق شعبية عريقة في قلب الرياض تجمع بين التراث والحداثة، تضم محلات للعطور والمنسوجات والتحف والمقتنيات التراثية السعودية الأصيلة.",
+      "description_en": "Traditional popular markets in the heart of Riyadh blending heritage and modernity, featuring shops for perfumes, textiles, antiques, and authentic Saudi collectibles.",
+      "address": "Al Dirah, Riyadh",
+      "tags": [
+        "shopping",
+        "heritage",
+        "traditional",
+        "souq",
+        "culture"
+      ],
+      "google_place_id": "ChIJSbXhiFcdLz4RCOgBNNKIZn8",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.737707,
+        "lng": 46.661032899999995
+      }
+    },
+    {
+      "id": "riyadh_om_sharif",
+      "name_ar": "أم شريف",
+      "name_en": "Om Sharif",
+      "category": "restaurant",
+      "description_ar": "مطعم سعودي أصيل يقدم أشهى الأكلات النجدية التقليدية في أجواء تراثية دافئة تعكس روح الضيافة السعودية الأصيلة.",
+      "description_en": "An authentic Saudi restaurant serving traditional Najdi cuisine in warm heritage-inspired surroundings that reflect the essence of Saudi hospitality.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "saudi_cuisine",
+        "traditional",
+        "najdi",
+        "heritage"
+      ],
+      "google_place_id": "ChIJjf66g8gdLz4RrCltS08CdVw",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.731460199999997,
+        "lng": 46.6494851
+      }
+    },
+    {
+      "id": "riyadh_irtafaina",
+      "name_ar": "ارتفعنا",
+      "name_en": "Irtafaina",
+      "category": "heritage",
+      "description_ar": "وجهة تراثية وثقافية فريدة تجمع بين الفن والتاريخ السعودي، تتيح للزوار استكشاف الإرث الحضاري للمملكة من خلال معارض ومنشآت تفاعلية.",
+      "description_en": "A unique heritage and cultural destination combining Saudi art and history, allowing visitors to explore the Kingdom's civilizational legacy through interactive exhibitions.",
+      "address": "Riyadh",
+      "tags": [
+        "heritage",
+        "culture",
+        "art",
+        "history",
+        "interactive"
+      ],
+      "google_place_id": "ChIJJz_ee-8dLz4RC8ZEEt03qgo",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6668319,
+        "lng": 46.6267534
+      }
+    },
+    {
+      "id": "riyadh_park_mall",
+      "name_ar": "الرياض بارك",
+      "name_en": "Riyadh Park Mall",
+      "category": "shopping",
+      "description_ar": "مجمع تسوق راقٍ في شمال الرياض يضم أكثر من 400 متجر من كبرى العلامات التجارية المحلية والعالمية، إلى جانب مطاعم متنوعة وخيارات ترفيهية عائلية.",
+      "description_en": "An upscale shopping mall in north Riyadh housing over 400 stores from major local and international brands, alongside diverse dining and family entertainment options.",
+      "address": "King Fahd Road, North Riyadh",
+      "tags": [
+        "shopping",
+        "family",
+        "dining",
+        "entertainment",
+        "luxury"
+      ],
+      "google_place_id": "ChIJX7F44cXjLj4RW_nD7YWl_64",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7566256,
+        "lng": 46.6293917
+      }
+    },
+    {
+      "id": "riyadh_al_saa_al_akhira",
+      "name_ar": "الساعة الأخيرة",
+      "name_en": "Al Saa Al Akhira (The Last Hour)",
+      "category": "entertainment",
+      "description_ar": "تجربة ترفيهية مثيرة تجمع بين الإثارة والتشويق في غرف إفلات مصممة بعناية فائقة، تختبر قدرات الزوار على حل الألغاز والتفكير الإبداعي.",
+      "description_en": "A thrilling entertainment experience combining excitement and suspense through meticulously designed escape rooms that test visitors' puzzle-solving and creative thinking abilities.",
+      "address": "Riyadh",
+      "tags": [
+        "entertainment",
+        "escape_room",
+        "puzzle",
+        "adventure",
+        "group"
+      ],
+      "google_place_id": "ChIJM5djnjn9Lj4RT0tv-SrIHm4",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.7927875,
+        "lng": 46.6792294
+      }
+    },
+    {
+      "id": "riyadh_national_museum",
+      "name_ar": "المتحف الوطني السعودي",
+      "name_en": "Saudi National Museum",
+      "category": "museum",
+      "description_ar": "أحد أبرز المتاحف في الشرق الأوسط، يروي تاريخ المملكة العربية السعودية عبر ثمانية أجنحة تغطي الحضارات القديمة صولاً إلى عصر التوحيد والدولة الحديثة.",
+      "description_en": "One of the most prominent museums in the Middle East, telling Saudi Arabia's history across eight halls covering ancient civilizations through unification and the modern state.",
+      "address": "King Faisal Road, Al Murabba, Riyadh",
+      "tags": [
+        "museum",
+        "history",
+        "culture",
+        "heritage",
+        "family",
+        "free"
+      ],
+      "google_place_id": "ChIJ4cV14VUELz4RBfhtCX8cffo",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.648098299999997,
+        "lng": 46.710953599999996
+      }
+    },
+    {
+      "id": "riyadh_pnu_library",
+      "name_ar": "المكتبة المركزية في جامعة الأميرة نورة بنت عبد الرحمن",
+      "name_en": "Princess Nourah University Central Library",
+      "category": "library",
+      "description_ar": "مكتبة ضخمة تقع في حرم جامعة الأميرة نورة بنت عبد الرحمن، وتعد من أكبر المكتبات الجامعية في المملكة، تضم ملايين المراجع والمصادر العلمية.",
+      "description_en": "A vast library located on the Princess Nourah bint Abdulrahman University campus, considered one of the largest university libraries in the Kingdom, housing millions of references and scholarly resources.",
+      "address": "Princess Nourah University, Northern Ring Road, Riyadh",
+      "tags": [
+        "library",
+        "education",
+        "culture",
+        "academic"
+      ],
+      "google_place_id": "ChIJKV343437Lj4RU6y8SVh-zlQ",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.8466107,
+        "lng": 46.7239917
+      }
+    },
+    {
+      "id": "riyadh_nakheel_mall",
+      "name_ar": "النخيل مول",
+      "name_en": "Nakheel Mall",
+      "category": "shopping",
+      "description_ar": "مركز تسوق كبير في شمال الرياض يجمع بين التسوق والترفيه والمطاعم المتنوعة، ويعد من المجمعات التسويقية المفضلة لدى عائلات الرياض.",
+      "description_en": "A large shopping center in north Riyadh combining retail, entertainment, and diverse dining options, regarded as one of Riyadh families' preferred shopping destinations.",
+      "address": "King Fahd Road, North Riyadh",
+      "tags": [
+        "shopping",
+        "family",
+        "dining",
+        "entertainment"
+      ],
+      "google_place_id": "ChIJ44YnxoT9Lj4RS0PXSCpX91I",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.767943,
+        "lng": 46.714935999999994
+      }
+    },
+    {
+      "id": "riyadh_entrecote",
+      "name_ar": "الإنتريكوت كافيه دو باريس",
+      "name_en": "Entrecôte Café de Paris",
+      "category": "restaurant",
+      "description_ar": "مطعم فرنسي راقٍ يقدم تجربة طعام استثنائية مستوحاة من المقاهي الباريسية الكلاسيكية، اشتهر بطبق اللحم مع الصلصة السرية المميزة.",
+      "description_en": "An upscale French restaurant offering an exceptional dining experience inspired by classic Parisian cafés, renowned for its signature steak with secret sauce.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "french",
+        "fine_dining",
+        "romantic",
+        "steak"
+      ],
+      "google_place_id": "ChIJufFarUADLz4RsbJigAb3B94",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6900396,
+        "lng": 46.684837099999996
+      }
+    },
+    {
+      "id": "riyadh_park_avenue",
+      "name_ar": "بارك أفنيو",
+      "name_en": "Park Avenue",
+      "category": "shopping",
+      "description_ar": "وجهة تسوق وترفيه متكاملة تجمع بين المتاجر الراقية والمطاعم المتنوعة والخيارات الترفيهية في بيئة مصممة بأسلوب عصري أنيق.",
+      "description_en": "An integrated shopping and entertainment destination combining upscale stores, diverse restaurants, and entertainment options in a stylishly modern environment.",
+      "address": "Riyadh",
+      "tags": [
+        "shopping",
+        "entertainment",
+        "dining",
+        "luxury",
+        "family"
+      ],
+      "google_place_id": "ChIJr0ItR238Lj4Rw8XL6T2lsyQ",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.8273124,
+        "lng": 46.7276293
+      }
+    },
+    {
+      "id": "riyadh_bateel",
+      "name_ar": "بتيل",
+      "name_en": "Bateel",
+      "category": "cafe",
+      "description_ar": "علامة تجارية سعودية فاخرة متخصصة في التمور العضوية ومنتجاتها، تقدم في مقاهيها تشكيلة راقية من الشوكولاتة والمعجنات والمشروبات في أجواء أنيقة.",
+      "description_en": "A luxury Saudi brand specializing in organic dates and their products, offering in its cafés an elegant selection of chocolates, pastries, and beverages in refined surroundings.",
+      "address": "Multiple locations, Riyadh",
+      "tags": [
+        "cafe",
+        "luxury",
+        "dates",
+        "chocolate",
+        "saudi_brand"
+      ],
+      "google_place_id": "ChIJ9QNwvdMCLz4RSCj4-QSL_b8",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.711288399999997,
+        "lng": 46.6750875
+      }
+    },
+    {
+      "id": "riyadh_brunch_and_cake",
+      "name_ar": "براتش آند كيك",
+      "name_en": "Brunch & Cake",
+      "category": "cafe",
+      "description_ar": "كافيه ومطعم بأسلوب حياة عصري يقدم خيارات إفطار وغداء متنوعة وكيكات مميزة وعصائر طازجة في ديكور ملون بهيج.",
+      "description_en": "A lifestyle café and restaurant offering diverse brunch and lunch options, distinctive cakes, and fresh juices in a vibrant colorful décor.",
+      "address": "Riyadh",
+      "tags": [
+        "cafe",
+        "brunch",
+        "desserts",
+        "casual",
+        "instagrammable"
+      ],
+      "google_place_id": "ChIJzQncJIHjLj4R-ZyG5N3OxZs",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.761914599999997,
+        "lng": 46.6397118
+      }
+    },
+    {
+      "id": "riyadh_faisaliah_tower",
+      "name_ar": "برج الفيصلية",
+      "name_en": "Al Faisaliah Tower",
+      "category": "landmark",
+      "description_ar": "أحد أبرز معالم الرياض المعمارية، يبلغ ارتفاعه 267 متراً ويضم مركزاً تجارياً وفندقاً فاخراً وكرة زجاجية شهيرة توفر إطلالات بانورامية خلابة على الرياض.",
+      "description_en": "One of Riyadh's most prominent architectural landmarks, standing 267 meters tall, housing a commercial center, luxury hotel, and famous glass globe offering panoramic views of Riyadh.",
+      "address": "Olaya Street, Riyadh",
+      "tags": [
+        "landmark",
+        "architecture",
+        "panoramic_view",
+        "luxury",
+        "iconic"
+      ],
+      "google_place_id": "ChIJu7NmXqoDLz4RXrYhuYUKl8o",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.690209799999998,
+        "lng": 46.6851354
+      }
+    },
+    {
+      "id": "riyadh_benoit",
+      "name_ar": "بينوا",
+      "name_en": "Benoit",
+      "category": "restaurant",
+      "description_ar": "مطعم فرنسي راقٍ يتبع سلسلة آلان دوكاس العالمية، يقدم المطبخ الفرنسي الكلاسيكي بأعلى معايير الجودة في أجواء باريسية أصيلة.",
+      "description_en": "An upscale French restaurant part of the Alain Ducasse global chain, serving classic French cuisine to the highest quality standards in an authentic Parisian atmosphere.",
+      "address": "Al Faisaliah Tower, Riyadh",
+      "tags": [
+        "restaurant",
+        "french",
+        "fine_dining",
+        "luxury",
+        "alain_ducasse"
+      ],
+      "google_place_id": "ChIJcbRdwynjLj4Re2IZwouZmtU",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7640407,
+        "lng": 46.6401556
+      }
+    },
+    {
+      "id": "riyadh_boulevard_city",
+      "name_ar": "بوليفار رياض سيتي",
+      "name_en": "Boulevard Riyadh City",
+      "category": "entertainment",
+      "description_ar": "وجهة ترفيهية وتسويقية متكاملة تمتد على مساحة شاسعة في الرياض، تضم مئات المطاعم والمحلات التجارية وأماكن الترفيه والفعاليات الموسمية المتجددة.",
+      "description_en": "An integrated entertainment and lifestyle destination spanning a vast area in Riyadh, housing hundreds of restaurants, shops, entertainment venues, and rotating seasonal events.",
+      "address": "King Salman Road, Riyadh",
+      "tags": [
+        "entertainment",
+        "shopping",
+        "dining",
+        "family",
+        "events",
+        "outdoor"
+      ],
+      "google_place_id": "ChIJWyK3_PXjLj4RfqjCvJnbeLI",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.769368,
+        "lng": 46.6045514
+      }
+    },
+    {
+      "id": "riyadh_bait_althaqafa",
+      "name_ar": "بيت الثقافة – مكتبة التعاون العامة",
+      "name_en": "Bait Al Thaqafa – Al Taawun Public Library",
+      "category": "heritage",
+      "description_ar": "مركز ثقافي وتراثي يضم مكتبة عامة وقاعات للفعاليات الثقافية والأدبية، يهدف إلى نشر القراءة والثقافة في أوساط المجتمع الرياضي.",
+      "description_en": "A cultural and heritage center housing a public library and spaces for cultural and literary events, aimed at promoting reading and culture within the Riyadh community.",
+      "address": "Riyadh",
+      "tags": [
+        "culture",
+        "library",
+        "heritage",
+        "education",
+        "events"
+      ],
+      "google_place_id": "ChIJVxJYMwD9Lj4RUVwkVTF0PAE",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7798619,
+        "lng": 46.7062427
+      }
+    },
+    {
+      "id": "riyadh_bait_alcinema",
+      "name_ar": "بيت السينما",
+      "name_en": "Bait Al Cinema",
+      "category": "cinema",
+      "description_ar": "تجربة سينمائية فريدة في موقعها تجمع بين الفن السابع وعالم الترفيه في مكان مصمم بعناية يمنح السينما طابعها الكلاسيكي الأصيل.",
+      "description_en": "A unique cinematic experience blending the seventh art with the world of entertainment in a carefully designed venue that restores cinema's authentic classic character.",
+      "address": "Riyadh",
+      "tags": [
+        "cinema",
+        "entertainment",
+        "arts",
+        "culture"
+      ],
+      "google_place_id": "ChIJi01JYwDjLj4RqzHA1F3KsHk",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7934431,
+        "lng": 46.6541116
+      }
+    },
+    {
+      "id": "riyadh_bait_issa",
+      "name_ar": "بيت عيسى",
+      "name_en": "Bait Issa",
+      "category": "heritage",
+      "description_ar": "منزل تراثي تاريخي يمثل نموذجاً للعمارة النجدية التقليدية، تحول إلى معلم ثقافي يعكس نمط الحياة السعودي الأصيل قبل عقود.",
+      "description_en": "A historic heritage house representing a model of traditional Najdi architecture, transformed into a cultural landmark reflecting authentic Saudi lifestyle from decades past.",
+      "address": "Al Dirah, Riyadh",
+      "tags": [
+        "heritage",
+        "history",
+        "architecture",
+        "culture",
+        "traditional"
+      ],
+      "google_place_id": "ChIJWwv2zcodLz4Rk-Tod-vp1x0",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.6903982,
+        "lng": 46.6111151
+      }
+    },
+    {
+      "id": "riyadh_twisted_labs",
+      "name_ar": "تويستد لابز",
+      "name_en": "Twisted Labs",
+      "category": "entertainment",
+      "description_ar": "مركز ترفيهي مبتكر يقدم تجارب واقع افتراضي وألعاب تفاعلية متطورة في بيئة مصممة لتحدي العقل والجسد في آنٍ واحد.",
+      "description_en": "An innovative entertainment center offering advanced virtual reality experiences and interactive games in an environment designed to challenge both mind and body simultaneously.",
+      "address": "Riyadh",
+      "tags": [
+        "entertainment",
+        "vr",
+        "gaming",
+        "interactive",
+        "tech"
+      ],
+      "google_place_id": "ChIJxaNCqEHjLj4ReWQ3GHtbpgk",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.769312499999998,
+        "lng": 46.606562499999995
+      }
+    },
+    {
+      "id": "riyadh_kingdom_bridge",
+      "name_ar": "جسر برج المملكة العلوي",
+      "name_en": "Kingdom Centre Sky Bridge",
+      "category": "landmark",
+      "description_ar": "جسر معلق فريد يقع في قمة برج المملكة على ارتفاع 300 متر، يوفر إطلالات بانورامية استثنائية على مدينة الرياض من جميع الاتجاهات.",
+      "description_en": "A unique suspended bridge at the top of the Kingdom Centre Tower at 300 meters altitude, offering exceptional panoramic views of Riyadh city in all directions.",
+      "address": "Kingdom Centre Tower, Olaya Street, Riyadh",
+      "tags": [
+        "landmark",
+        "panoramic_view",
+        "architecture",
+        "iconic",
+        "experience"
+      ],
+      "google_place_id": "ChIJdZk8tiznLj4RBSsfYbEvl9I",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.711292999999998,
+        "lng": 46.6744619
+      }
+    },
+    {
+      "id": "riyadh_edge_of_world",
+      "name_ar": "حافة العالم",
+      "name_en": "Edge of the World",
+      "category": "nature",
+      "description_ar": "تكوين جيولوجي ذهول يقع على بعد 90 كيلومتراً شمال غرب الرياض، تشكّل عبر ملايين السنين ليوفر إطلالات خلابة على هضبة نجد والأفق الممتد في البعيد.",
+      "description_en": "A stunning geological formation located 90 km northwest of Riyadh, formed over millions of years, offering breathtaking views over the Najd plateau and the distant horizon.",
+      "address": "90km northwest of Riyadh",
+      "tags": [
+        "nature",
+        "adventure",
+        "hiking",
+        "outdoor",
+        "scenic",
+        "photography"
+      ],
+      "google_place_id": "ChIJJRkkqL5FKT4RNSi2b2SS1P0",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": false,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.948606299999998,
+        "lng": 45.9884121
+      }
+    },
+    {
+      "id": "riyadh_zoo",
+      "name_ar": "حديقة الحيوانات بالرياض",
+      "name_en": "Riyadh Zoo",
+      "category": "nature",
+      "description_ar": "أكبر حدائق الحيوانات في المملكة العربية السعودية، تضم مئات الأنواع من الحيوانات والطيور والزواحف من مختلف أنحاء العالم في بيئات محاكية لموائلها الطبيعية.",
+      "description_en": "The largest zoo in Saudi Arabia, housing hundreds of species of animals, birds, and reptiles from around the world in environments simulating their natural habitats.",
+      "address": "East Riyadh",
+      "tags": [
+        "nature",
+        "family",
+        "animals",
+        "outdoor",
+        "education",
+        "kids"
+      ],
+      "google_place_id": "ChIJCWiDV5cFLz4RgycD1WJtVEo",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6752835,
+        "lng": 46.7375159
+      }
+    },
+    {
+      "id": "riyadh_watan_park",
+      "name_ar": "حديقة الوطن",
+      "name_en": "Al Watan Park",
+      "category": "nature",
+      "description_ar": "حديقة عامة واسعة في الرياض تمتد على مساحة كبيرة، توفر مساحات خضراء ومسارات للمشي والدراجات ومرافق ترفيهية للعائلات.",
+      "description_en": "A large public park in Riyadh spreading over an extensive area, providing green spaces, walking and cycling paths, and recreational facilities for families.",
+      "address": "Riyadh",
+      "tags": [
+        "nature",
+        "park",
+        "family",
+        "outdoor",
+        "walking",
+        "free"
+      ],
+      "google_place_id": "ChIJM_V2-1QELz4RS3o25MQS2NY",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.645261899999998,
+        "lng": 46.7128468
+      }
+    },
+    {
+      "id": "riyadh_hay_aldahu",
+      "name_ar": "حي الدحو",
+      "name_en": "Hay Al Dahu",
+      "category": "heritage",
+      "description_ar": "حي تاريخي عريق يحتفظ بطابعه المعماري التقليدي، يمثل نموذجاً نادراً للأحياء السعودية القديمة بأزقتها الضيقة وبيوتها الطينية التاريخية.",
+      "description_en": "An ancient historic neighborhood retaining its traditional architectural character, representing a rare model of old Saudi neighborhoods with their narrow alleyways and historic mud-brick houses.",
+      "address": "Al Dirah, Riyadh",
+      "tags": [
+        "heritage",
+        "history",
+        "architecture",
+        "culture",
+        "walking"
+      ],
+      "google_place_id": "ChIJqTIDMtwFLz4RlEDJdT4I22Y",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.629409199999998,
+        "lng": 46.7135202
+      }
+    },
+    {
+      "id": "riyadh_the_esplanade",
+      "name_ar": "ذا اسبلاند",
+      "name_en": "The Esplanade",
+      "category": "shopping",
+      "description_ar": "وجهة تسوق وترفيه مفتوحة على الهواء تضم مجموعة متنوعة من المتاجر والمطاعم والمقاهي في بيئة خارجية مصممة بأناقة.",
+      "description_en": "An open-air shopping and entertainment destination housing a diverse collection of stores, restaurants, and cafés in an elegantly designed outdoor environment.",
+      "address": "Riyadh",
+      "tags": [
+        "shopping",
+        "outdoor",
+        "dining",
+        "cafes",
+        "lifestyle"
+      ],
+      "google_place_id": "ChIJ384k3dAdLz4RsNfdNysgENs",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7259243,
+        "lng": 46.6435257
+      }
+    },
+    {
+      "id": "riyadh_the_groves",
+      "name_ar": "ذا جروفز",
+      "name_en": "The Groves",
+      "category": "entertainment",
+      "description_ar": "وجهة ترفيهية راقية في جنوب الرياض تتميز بتصميمها المستوحى من الطبيعة، تضم مطاعم عالمية ومقاهٍ فاخرة وفعاليات ترفيهية متنوعة على مدار العام.",
+      "description_en": "An upscale entertainment destination in south Riyadh distinguished by its nature-inspired design, featuring world-class restaurants, luxury cafés, and diverse entertainment events throughout the year.",
+      "address": "Rafiah, South Riyadh",
+      "tags": [
+        "entertainment",
+        "dining",
+        "luxury",
+        "nature",
+        "events",
+        "outdoor"
+      ],
+      "google_place_id": "ChIJBfZ0IvEdLz4RIIDy7OYsozM",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6354471,
+        "lng": 46.6719502
+      }
+    },
+    {
+      "id": "riyadh_zuma",
+      "name_ar": "زوما",
+      "name_en": "Zuma",
+      "category": "restaurant",
+      "description_ar": "مطعم ياباني عالمي الشهرة يقدم المطبخ الياباني العصري الإيزاكايا في أجواء أنيقة، يعد من أبرز تجارب تناول الطعام الفاخرة في الرياض.",
+      "description_en": "A world-renowned Japanese restaurant serving contemporary Izakaya-style Japanese cuisine in elegant surroundings, considered one of Riyadh's most prominent fine dining experiences.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "japanese",
+        "fine_dining",
+        "luxury",
+        "izakaya"
+      ],
+      "google_place_id": "ChIJfUYgwBEZLD4RkyiHMGJLPKA",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7655216,
+        "lng": 46.6396569
+      }
+    },
+    {
+      "id": "riyadh_san_carlo",
+      "name_ar": "سان كارلو شيشيتي",
+      "name_en": "San Carlo Cicchetti",
+      "category": "restaurant",
+      "description_ar": "مطعم إيطالي راقٍ يقدم المطبخ الإيطالي الكلاسيكي والعصري في أجواء ساحرة مستوحاة من أناقة المطاعم الإيطالية العريقة.",
+      "description_en": "An upscale Italian restaurant serving classic and contemporary Italian cuisine in a charming atmosphere inspired by the elegance of traditional Italian dining.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "italian",
+        "fine_dining",
+        "luxury",
+        "european"
+      ],
+      "google_place_id": "ChIJw5k5yWwDLz4RDBP1EblRY1I",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.702392999999997,
+        "lng": 46.705748
+      }
+    },
+    {
+      "id": "riyadh_centria_mall",
+      "name_ar": "سنتريا مول",
+      "name_en": "Centria Mall",
+      "category": "shopping",
+      "description_ar": "مركز تسوق فاخر في قلب العليا بالرياض يضم أرقى العلامات التجارية العالمية والمطاعم الراقية، يعد وجهة التسوق المفضلة لمحبي الأزياء والمخيلة.",
+      "description_en": "A luxury shopping center in the heart of Al Olaya district housing the finest global brands and upscale restaurants, considered the preferred shopping destination for fashion and luxury enthusiasts.",
+      "address": "Olaya Street, Riyadh",
+      "tags": [
+        "shopping",
+        "luxury",
+        "fashion",
+        "dining",
+        "upscale"
+      ],
+      "google_place_id": "ChIJq2uRCTsDLz4RjccbMfSnJ7Q",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.697721599999998,
+        "lng": 46.6836943
+      }
+    },
+    {
+      "id": "riyadh_super_park",
+      "name_ar": "سوبر بارك",
+      "name_en": "Super Park",
+      "category": "entertainment",
+      "description_ar": "مركز ترفيه عائلي ضخم يضم أكبر مجموعة من الألعاب الترفيهية والرياضية تحت سقف واحد، يشمل الترامبولينات والتسلق والألعاب الإلكترونية وغيرها الكثير.",
+      "description_en": "A massive family entertainment center housing the largest collection of recreational and sports games under one roof, including trampolines, climbing walls, electronic games, and much more.",
+      "address": "Riyadh",
+      "tags": [
+        "entertainment",
+        "family",
+        "kids",
+        "sports",
+        "indoor",
+        "trampoline"
+      ],
+      "google_place_id": "ChIJXfoUKAADLz4R3S58R_BLjdY",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.744561299999997,
+        "lng": 46.6799916
+      }
+    },
+    {
+      "id": "riyadh_sushi_samba",
+      "name_ar": "سوشي سامبا",
+      "name_en": "Sushi Samba",
+      "category": "restaurant",
+      "description_ar": "مطعم عالمي يمزج بين المطبخ الياباني والبرازيلي بشكل فريد، يقدم تجربة طعام استثنائية تجمع بين نكهات اليابان وأمريكا اللاتينية في أجواء نابضة بالحيوية.",
+      "description_en": "A global restaurant uniquely blending Japanese and Brazilian cuisine, offering an exceptional dining experience combining Japanese and Latin American flavors in vibrant surroundings.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "japanese",
+        "brazilian",
+        "fusion",
+        "fine_dining",
+        "lively"
+      ],
+      "google_place_id": "ChIJn-zOyrbjLj4Rb7WIoARrWpA",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7631218,
+        "lng": 46.6390302
+      }
+    },
+    {
+      "id": "riyadh_souq_alzal",
+      "name_ar": "سوق الزل",
+      "name_en": "Souq Al Zal",
+      "category": "shopping",
+      "description_ar": "سوق تراثي شعبي عريق في قلب الرياض القديمة، يُباع فيه الذهب والفضة والعطور والحلي والتحف التراثية بأسلوب المزاد التقليدي الأصيل.",
+      "description_en": "An ancient traditional market in old Riyadh where gold, silver, perfumes, jewelry, and heritage antiques are sold in the authentic traditional auction style.",
+      "address": "Al Dirah, Riyadh",
+      "tags": [
+        "shopping",
+        "heritage",
+        "traditional",
+        "souq",
+        "gold",
+        "antiques"
+      ],
+      "google_place_id": "ChIJ0-asNKEFLz4R5VqQnFzn-ik",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.6289429,
+        "lng": 46.712191499999996
+      }
+    },
+    {
+      "id": "riyadh_farmers_market",
+      "name_ar": "سوق يوم المزارعون",
+      "name_en": "Farmers' Day Market",
+      "category": "shopping",
+      "description_ar": "سوق أسبوعي متخصص يجمع المزارعين المحليين والمنتجين الحرفيين، يقدم الخضار والفواكه الطازجة والمنتجات العضوية والحرف اليدوية في أجواء مجتمعية دافئة.",
+      "description_en": "A specialized weekly market bringing together local farmers and artisan producers, offering fresh vegetables, fruits, organic products, and handicrafts in a warm community atmosphere.",
+      "address": "Riyadh",
+      "tags": [
+        "shopping",
+        "organic",
+        "fresh_produce",
+        "artisan",
+        "community",
+        "weekly"
+      ],
+      "google_place_id": "ChIJl201bLTiLj4RN2zkc-vPAbs",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.756594000000003,
+        "lng": 46.6671431
+      }
+    },
+    {
+      "id": "riyadh_solitaire_mall",
+      "name_ar": "سوليتر مول",
+      "name_en": "Solitaire Mall",
+      "category": "shopping",
+      "description_ar": "مركز تسوق متميز في الرياض يجمع بين العلامات التجارية الراقية والمطاعم المتنوعة في بيئة تسوق عصرية ومريحة.",
+      "description_en": "A distinctive shopping center in Riyadh combining upscale brands and diverse restaurants in a modern and comfortable retail environment.",
+      "address": "Riyadh",
+      "tags": [
+        "shopping",
+        "dining",
+        "family",
+        "brands"
+      ],
+      "google_place_id": "ChIJcYTQDwDjLj4RZEiboV6gZzM",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.8007302,
+        "lng": 46.651342500000005
+      }
+    },
+    {
+      "id": "riyadh_shoto_matte",
+      "name_ar": "شوتو ماتي",
+      "name_en": "Shoto Matte",
+      "category": "restaurant",
+      "description_ar": "مطعم ياباني ولاتيني فريد يمزج بين ثقافتين متباينتين في تجربة طعام لا مثيل لها، يقدم قائمة طعام مبتكرة تجمع بين نكهات اليابان وأمريكا اللاتينية.",
+      "description_en": "A unique Japanese-Latin restaurant blending two contrasting cultures in an unparalleled dining experience, offering an innovative menu combining the flavors of Japan and Latin America.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "japanese",
+        "latin",
+        "fusion",
+        "fine_dining",
+        "innovative"
+      ],
+      "google_place_id": "ChIJx93VDADjLj4RBvkJUPFE8ug",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7675518,
+        "lng": 46.6404272
+      }
+    },
+    {
+      "id": "riyadh_tajrid_gallery",
+      "name_ar": "صالة تجريد للفنون",
+      "name_en": "Tajrid Art Gallery",
+      "category": "heritage",
+      "description_ar": "صالة فنية متخصصة في الفنون التشكيلية العربية والسعودية المعاصرة، تستضيف معارض دورية لأبرز الفنانين المحليين والعرب وتعزز الحوار الثقافي والإبداعي.",
+      "description_en": "An art gallery specializing in contemporary Arab and Saudi visual arts, hosting periodic exhibitions by prominent local and Arab artists and fostering cultural and creative dialogue.",
+      "address": "Riyadh",
+      "tags": [
+        "art",
+        "culture",
+        "gallery",
+        "contemporary",
+        "saudi_art"
+      ],
+      "google_place_id": "ChIJJ-o0_UgDLz4Rk6csYzyDYdc",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.686743999999997,
+        "lng": 46.688997699999994
+      }
+    },
+    {
+      "id": "riyadh_tokyo_restaurant",
+      "name_ar": "طوكيو",
+      "name_en": "Tokyo Restaurant",
+      "category": "restaurant",
+      "description_ar": "مطعم ياباني فاخر يعيد تجسيد روح المطبخ الياباني الأصيل في الرياض، يقدم مجموعة واسعة من السوشي والساشيمي وأطباق الغريل والمأكولات اليابانية التقليدية.",
+      "description_en": "A luxury Japanese restaurant recreating the spirit of authentic Japanese cuisine in Riyadh, offering a wide selection of sushi, sashimi, grilled dishes, and traditional Japanese food.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "japanese",
+        "sushi",
+        "fine_dining",
+        "luxury"
+      ],
+      "google_place_id": "ChIJdZEv6ecCLz4RgqQ02zKka6Y",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7181459,
+        "lng": 46.6867051
+      }
+    },
+    {
+      "id": "riyadh_assib_najd",
+      "name_ar": "عسيب نجد",
+      "name_en": "Assib Najd",
+      "category": "restaurant",
+      "description_ar": "مطعم سعودي نجدي أصيل يقدم الأكلات الشعبية التقليدية في أجواء تراثية دافئة، اشتهر بكرم ضيافته وتقديمه لأشهى الأطباق النجدية العريقة.",
+      "description_en": "An authentic Najdi Saudi restaurant serving traditional popular dishes in a warm heritage atmosphere, renowned for its generosity, hospitality, and the most flavorful traditional Najdi cuisine.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "saudi_cuisine",
+        "najdi",
+        "traditional",
+        "heritage"
+      ],
+      "google_place_id": "ChIJPZbTCTblLj4RD_ibWiet-9g",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.8125975,
+        "lng": 46.627004299999996
+      }
+    },
+    {
+      "id": "riyadh_granada_mall",
+      "name_ar": "غرناطة مول",
+      "name_en": "Granada Mall",
+      "category": "shopping",
+      "description_ar": "مركز تسوق راسخ في شرق الرياض يضم مجموعة واسعة من المتاجر والمطاعم والخيارات الترفيهية، يعد وجهة تسويقية مفضلة لسكان المنطقة الشرقية في الرياض.",
+      "description_en": "An established shopping center in east Riyadh housing a wide range of stores, restaurants, and entertainment options, considered a preferred shopping destination for residents of eastern Riyadh.",
+      "address": "East Riyadh",
+      "tags": [
+        "shopping",
+        "family",
+        "dining",
+        "entertainment"
+      ],
+      "google_place_id": "ChIJ01wMi-r9Lj4RhAAXga0t3ss",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7810998,
+        "lng": 46.7297687
+      }
+    },
+    {
+      "id": "riyadh_fan_alsabaa",
+      "name_ar": "فن السبع الرطب",
+      "name_en": "Fan Al Sabaa Al Ratb",
+      "category": "heritage",
+      "description_ar": "مساحة ثقافية وإبداعية فريدة تعيد إحياء الفنون التراثية السعودية، وتشكل جسراً بين الموروث الشعبي الأصيل والتعبير الفني المعاصر.",
+      "description_en": "A unique cultural and creative space reviving traditional Saudi arts, forming a bridge between authentic popular heritage and contemporary artistic expression.",
+      "address": "Riyadh",
+      "tags": [
+        "heritage",
+        "art",
+        "culture",
+        "traditional",
+        "creative"
+      ],
+      "google_place_id": "ChIJTfQHMiwELz4RskUQzTTuzC4",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6576782,
+        "lng": 46.741066
+      }
+    },
+    {
+      "id": "riyadh_view_mall",
+      "name_ar": "فيو مول",
+      "name_en": "View Mall",
+      "category": "shopping",
+      "description_ar": "مركز تسوق عصري مميز يتميز بموقعه المتميز وتصميمه الفريد الذي يوفر إطلالات بانورامية جميلة، يضم مجموعة من المتاجر والمطاعم والمقاهي.",
+      "description_en": "A modern shopping center distinguished by its prime location and unique design offering beautiful panoramic views, housing a collection of stores, restaurants, and cafés.",
+      "address": "Riyadh",
+      "tags": [
+        "shopping",
+        "dining",
+        "cafes",
+        "view",
+        "modern"
+      ],
+      "google_place_id": "ChIJIR-8mrUDLz4R3qmMxNlzR0c",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.695957,
+        "lng": 46.728578
+      }
+    },
+    {
+      "id": "riyadh_ghamra_village",
+      "name_ar": "قرية غمرة السياحية",
+      "name_en": "Ghamra Tourist Village",
+      "category": "nature",
+      "description_ar": "قرية سياحية ريفية تقع في ضواحي الرياض، توفر تجربة حياة بدوية أصيلة وسط الطبيعة الصحراوية مع خيارات الإقامة التراثية والأنشطة الخارجية المتنوعة.",
+      "description_en": "A rural tourist village on the outskirts of Riyadh providing an authentic Bedouin life experience amid desert nature, with heritage accommodation options and diverse outdoor activities.",
+      "address": "Outskirts of Riyadh",
+      "tags": [
+        "nature",
+        "heritage",
+        "outdoor",
+        "bedouin",
+        "camping",
+        "adventure"
+      ],
+      "google_place_id": "ChIJld5xPUXjLj4R5Lww7AA_QcM",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.776147299999998,
+        "lng": 46.577241699999995
+      }
+    },
+    {
+      "id": "riyadh_al_subaihi_palace",
+      "name_ar": "قصر السبيعي التاريخي",
+      "name_en": "Al Subaihi Historical Palace",
+      "category": "heritage",
+      "description_ar": "قصر تاريخي يعود للعصر العثماني ويتميز بعمارته الطينية النجدية الأصيلة، يروي قصص الحقبة التاريخية لمنطقة الرياض ويجسد روح العمارة السعودية التقليدية.",
+      "description_en": "A historic palace dating to the Ottoman era distinguished by its authentic Najdi mud architecture, narrating stories of Riyadh's historical era and embodying the spirit of traditional Saudi architecture.",
+      "address": "Al Dirah, Riyadh",
+      "tags": [
+        "heritage",
+        "history",
+        "architecture",
+        "palace",
+        "culture"
+      ],
+      "google_place_id": "ChIJ99RJ-FUELz4RdfqSva41Zd4",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.6465518,
+        "lng": 46.709168999999996
+      }
+    },
+    {
+      "id": "riyadh_murabba_palace",
+      "name_ar": "قصر المربع",
+      "name_en": "Al Murabba Palace",
+      "category": "heritage",
+      "description_ar": "قصر تاريخي بناه الملك عبدالعزيز عام 1936م، ويعد نموذجاً بارزاً للعمارة النجدية التقليدية ويروي تاريخ تأسيس المملكة العربية السعودية الحديثة.",
+      "description_en": "A historic palace built by King Abdulaziz in 1936, considered a prominent model of traditional Najdi architecture and narrating the history of founding the modern Saudi state.",
+      "address": "Al Murabba, Riyadh",
+      "tags": [
+        "heritage",
+        "history",
+        "palace",
+        "architecture",
+        "saudi_history"
+      ],
+      "google_place_id": "ChIJ99RJ-FUELz4RdfqSva41Zd4",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6465518,
+        "lng": 46.709168999999996
+      }
+    },
+    {
+      "id": "riyadh_masmak_palace",
+      "name_ar": "قصر المصمك",
+      "name_en": "Al Masmak Palace",
+      "category": "heritage",
+      "description_ar": "قلعة تاريخية بُنيت في القرن التاسع عشر الميلادي، وتعد رمزاً لتوحيد المملكة العربية السعودية. شهدت أحداث معركة الرياض عام 1902م التي أسس فيها الملك عبدالعزيز دولته.",
+      "description_en": "A 19th-century mud fortress and landmark of Saudi unification, site of the 1902 Battle of Riyadh where King Abdulaziz established his state. Now a museum open to visitors.",
+      "address": "Al Dirah, Riyadh",
+      "tags": [
+        "heritage",
+        "history",
+        "museum",
+        "culture",
+        "family",
+        "free",
+        "iconic"
+      ],
+      "google_place_id": "ChIJs3n7j6YFLz4RZxdCGsEGHK8",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6312147,
+        "lng": 46.7133804
+      }
+    },
+    {
+      "id": "riyadh_hota_cave",
+      "name_ar": "كهف هيت",
+      "name_en": "Hota Cave (Kahf Heet)",
+      "category": "nature",
+      "description_ar": "كهف طبيعي مذهل يقع جنوب الرياض على عمق 15 متراً، يضم بحيرة داخلية فريدة وتكوينات جيولوجية نادرة تجعله من أبرز المعالم الطبيعية في المملكة.",
+      "description_en": "A stunning natural cave 15 meters deep south of Riyadh, featuring a unique underground lake and rare geological formations, making it one of the Kingdom's most notable natural landmarks.",
+      "address": "South of Riyadh, near Al Kharj Road",
+      "tags": [
+        "nature",
+        "adventure",
+        "cave",
+        "geology",
+        "unique",
+        "outdoor"
+      ],
+      "google_place_id": "ChIJwyRxjUiXLz4R9VBxkotLbd0",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": false,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.485322099999998,
+        "lng": 46.9966058
+      }
+    },
+    {
+      "id": "riyadh_koru",
+      "name_ar": "كورو",
+      "name_en": "Koru",
+      "category": "restaurant",
+      "description_ar": "مطعم متميز يقدم تجربة طعام عصرية ومبتكرة تجمع بين المطبخ العالمي والمحلي في أجواء أنيقة تجمع بين الراحة والرقي.",
+      "description_en": "A distinctive restaurant offering an innovative contemporary dining experience combining global and local cuisine in elegant surroundings that blend comfort and refinement.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "modern",
+        "fusion",
+        "fine_dining",
+        "elegant"
+      ],
+      "google_place_id": "ChIJUTl-1yDjLj4RiFhekwx1mt8",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.760361,
+        "lng": 46.639149599999996
+      }
+    },
+    {
+      "id": "riyadh_la_rustica",
+      "name_ar": "لا رستيكا",
+      "name_en": "La Rustica",
+      "category": "restaurant",
+      "description_ar": "مطعم إيطالي دافئ يتميز بأجوائه الريفية الأصيلة وقائمة طعام الغنية بالأطباق الإيطالية التقليدية، يوفر تجربة طعام عائلية لا تُنسى.",
+      "description_en": "A warm Italian restaurant distinguished by its authentic rustic atmosphere and rich menu of traditional Italian dishes, providing an unforgettable family dining experience.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "italian",
+        "casual",
+        "family",
+        "traditional"
+      ],
+      "google_place_id": "ChIJEeMOZDkDLz4RRyoisW4mJqI",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6945896,
+        "lng": 46.6834839
+      }
+    },
+    {
+      "id": "riyadh_listen_valley",
+      "name_ar": "ليسن فالي",
+      "name_en": "Listen Valley",
+      "category": "landmark",
+      "description_ar": "مساحة معمارية وفنية فريدة تجمع بين الهندسة المعمارية الحديثة والفن التجريبي، تقام فيها فعاليات موسيقية وثقافية في محيط طبيعي ساحر.",
+      "description_en": "A unique architectural and artistic space combining modern architecture and experimental art, hosting musical and cultural events in a captivating natural setting.",
+      "address": "Riyadh",
+      "tags": [
+        "architecture",
+        "art",
+        "culture",
+        "events",
+        "music",
+        "outdoor"
+      ],
+      "google_place_id": "ChIJL38KvwAdLz4Rh8c-LoOjP48",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6922282,
+        "lng": 46.6332502
+      }
+    },
+    {
+      "id": "riyadh_mamo",
+      "name_ar": "مامو ميكيلانجيلو أنجيلي",
+      "name_en": "Mamo Michelangelo",
+      "category": "restaurant",
+      "description_ar": "مطعم إيطالي فاخر يعيد إحياء روح المطبخ الإيطالي الكلاسيكي بلمسات عصرية، يقدم أجود أطباق المعكرونة والبيتزا والمأكولات البحرية في أجواء رومانسية ساحرة.",
+      "description_en": "A luxury Italian restaurant reviving the spirit of classic Italian cuisine with modern touches, serving the finest pasta, pizza, and seafood dishes in a charming romantic atmosphere.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "italian",
+        "fine_dining",
+        "luxury",
+        "pasta",
+        "romantic"
+      ],
+      "google_place_id": "ChIJBTLTVrwDLz4R-ZkO2YYQP9U",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6897082,
+        "lng": 46.6849989
+      }
+    },
+    {
+      "id": "riyadh_hamdan_museum",
+      "name_ar": "متحف الحمدان التراثي",
+      "name_en": "Al Hamdan Heritage Museum",
+      "category": "museum",
+      "description_ar": "متحف تراثي خاص يضم مجموعة استثنائية من القطع التراثية والأثرية السعودية والخليجية التي جمعها صاحبه عبر عقود من الشغل بالتراث والتاريخ.",
+      "description_en": "A private heritage museum housing an exceptional collection of Saudi and Gulf heritage and archaeological pieces gathered by its owner over decades of passion for heritage and history.",
+      "address": "Riyadh",
+      "tags": [
+        "museum",
+        "heritage",
+        "history",
+        "culture",
+        "antiques"
+      ],
+      "google_place_id": "ChIJZ5lglwkALz4R66p7kudCIJk",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7841773,
+        "lng": 46.823279899999996
+      }
+    },
+    {
+      "id": "riyadh_thadiq",
+      "name_ar": "محافظة ثادق",
+      "name_en": "Thadiq Governorate",
+      "category": "nature",
+      "description_ar": "محافظة تقع شمال الرياض تشتهر بواحاتها النخيل الخضراء وموقعها التاريخي العريق، تعد وجهة مثالية للسياحة الريفية والتراثية بعيداً عن صخب المدينة.",
+      "description_en": "A governorate north of Riyadh renowned for its green date palm oases and ancient historic fortress, considered an ideal destination for rural and heritage tourism away from city bustle.",
+      "address": "North of Riyadh, 100km",
+      "tags": [
+        "nature",
+        "heritage",
+        "rural",
+        "outdoor",
+        "oasis",
+        "photography"
+      ],
+      "google_place_id": "ChIJjRzED4HBKz4RTPju8lulJJA",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 25.2794256,
+        "lng": 45.870706
+      }
+    },
+    {
+      "id": "riyadh_wuoul_reserve",
+      "name_ar": "محمية الوعول",
+      "name_en": "Arabian Oryx Reserve (Mahmiyet Al Wuoul)",
+      "category": "nature",
+      "description_ar": "محمية طبيعية ملكية تهدف إلى الحفاظ على الوعل العربي وغيره من الحيوانات البرية المهددة بالانقراض، تتيح للزوار مشاهدة الحياة البرية في بيئتها الطبيعية.",
+      "description_en": "A royal natural reserve aimed at conserving the Arabian Tahr and other endangered wildlife, allowing visitors to observe wildlife in their natural habitat.",
+      "address": "Riyadh Region",
+      "tags": [
+        "nature",
+        "wildlife",
+        "conservation",
+        "outdoor",
+        "photography"
+      ],
+      "google_place_id": "ChIJqRuc0B2fYT4RH0QkZe5b_DM",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 23.059594999999998,
+        "lng": 54.845168699999995
+      }
+    },
+    {
+      "id": "riyadh_kafd",
+      "name_ar": "مركز الملك عبد الله المالي (كافد)",
+      "name_en": "King Abdullah Financial District (KAFD)",
+      "category": "landmark",
+      "description_ar": "مدينة مالية ومتكاملة تمثل رمزاً لطموح المملكة الاقتصادي، تضم ناطحات سحاب أيقونية ومراكز أعمال ومرافق ترفيهية وفندقية على مساحة شاسعة في شمال الرياض.",
+      "description_en": "An integrated financial city symbolizing the Kingdom's economic ambition, housing iconic skyscrapers, business centers, and entertainment and hotel facilities over a vast area in north Riyadh.",
+      "address": "Northern Ring Road, Riyadh",
+      "tags": [
+        "landmark",
+        "architecture",
+        "business",
+        "modern",
+        "iconic"
+      ],
+      "google_place_id": "0x3e2ee2fb056ead47:0x828d40023cc0ff61",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7658673,
+        "lng": 46.6433869
+      }
+    },
+    {
+      "id": "riyadh_kingdom_centre",
+      "name_ar": "مركز المملكة",
+      "name_en": "Kingdom Centre",
+      "category": "shopping",
+      "description_ar": "أيقونة معمارية شاهقة وأحد أبرز المعالم في الرياض، يضم مركزها تجارياً فاخراً وفندق فور سيزونز وجسرها العلوي في القمة يوفر إطلالات بانورامية لا مثيل لها.",
+      "description_en": "A soaring architectural icon and one of Riyadh's most prominent landmarks, housing a luxury shopping center, Four Seasons Hotel, and a sky bridge at the top offering unparalleled panoramic views.",
+      "address": "Olaya Street, Riyadh",
+      "tags": [
+        "shopping",
+        "luxury",
+        "landmark",
+        "iconic",
+        "architecture",
+        "panoramic_view"
+      ],
+      "google_place_id": "ChIJR-YA7tMCLz4R1LtpAg6WuTs",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7111837,
+        "lng": 46.673401
+      }
+    },
+    {
+      "id": "riyadh_munaikh_viewpoint",
+      "name_ar": "مركز زوار تل مناخ",
+      "name_en": "Munaikh Viewpoint Visitor Center",
+      "category": "heritage",
+      "description_ar": "مركز زيارة يقع على تل مناخ الأثري المطل على الرياض القديمة، يروي قصة المدينة عبر العصور ويتيح إطلالات رائعة على المنطقة التاريخية.",
+      "description_en": "A visitor center located on the historic Munaikh Hill overlooking old Riyadh, narrating the city's story across the ages and offering magnificent views of the historic district.",
+      "address": "Al Dirah, Riyadh",
+      "tags": [
+        "heritage",
+        "history",
+        "culture",
+        "panoramic_view",
+        "museum"
+      ],
+      "google_place_id": "ChIJ4cV14VUELz4RBfhtCX8cffo",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.648098299999997,
+        "lng": 46.710953599999996
+      }
+    },
+    {
+      "id": "riyadh_awani",
+      "name_ar": "مطعم أواني",
+      "name_en": "Awani Restaurant",
+      "category": "restaurant",
+      "description_ar": "مطعم سعودي راقٍ يقدم تجربة طعام استثنائية تعيد اكتشاف المطبخ السعودي التقليدي بأسلوب عصري ومبتكر يليق بتطلعات الضيف الذواقة.",
+      "description_en": "An upscale Saudi restaurant offering an exceptional dining experience that rediscovers traditional Saudi cuisine in an innovative contemporary style befitting the discerning guest.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "saudi_cuisine",
+        "fine_dining",
+        "modern",
+        "innovative"
+      ],
+      "google_place_id": "ChIJ3V8HChcdLz4ROa_zTUUpYQo",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.731095999999997,
+        "lng": 46.6485886
+      }
+    },
+    {
+      "id": "riyadh_aok",
+      "name_ar": "مطعم A.O.K",
+      "name_en": "A.O.K Restaurant",
+      "category": "restaurant",
+      "description_ar": "مطعم عصري يقدم قائمة طعام متنوعة تجمع بين المأكولات الصحية ومفهوم الطعام الجيد في أجواء مريحة وعصرية.",
+      "description_en": "A contemporary restaurant offering a diverse menu combining healthy food concepts and quality dining in comfortable and modern surroundings.",
+      "address": "Riyadh",
+      "tags": [
+        "restaurant",
+        "healthy",
+        "modern",
+        "casual",
+        "diverse"
+      ],
+      "google_place_id": "ChIJT-mSFA_jLj4RT0mmmft5eb4",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7610884,
+        "lng": 46.6404467
+      }
+    },
+    {
+      "id": "riyadh_naila_gallery",
+      "name_ar": "معرض نايلا للفنون",
+      "name_en": "Naila Art Gallery",
+      "category": "heritage",
+      "description_ar": "إحدى أعرق الصالات الفنية في الرياض، تعتني باكتشاف الفنانين السعوديين الشباب وتقديمهم للساحة الفنية المحلية والعالمية عبر معارض متنوعة ومبادرات إبداعية.",
+      "description_en": "One of Riyadh's most distinguished art galleries, dedicated to discovering young Saudi artists and introducing them to local and international art scenes through diverse exhibitions and creative initiatives.",
+      "address": "Riyadh",
+      "tags": [
+        "art",
+        "gallery",
+        "culture",
+        "saudi_art",
+        "contemporary"
+      ],
+      "google_place_id": "ChIJMa9t6NUcLz4R8ZLIu1qk_HM",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.702040399999998,
+        "lng": 46.6664227
+      }
+    },
+    {
+      "id": "riyadh_le_deux_magots",
+      "name_ar": "ليليه دو ماجي",
+      "name_en": "Les Deux Magots Café",
+      "category": "cafe",
+      "description_ar": "نسخة رياضية من المقهى الباريسي الأسطوري الذي ارتاده أعظم الأدباء والفلاسفة الفرنسيين، يقدم قهوة استثنائية ومعجنات رفيعة في أجواء ثقافية راقية.",
+      "description_en": "A Riyadh edition of the legendary Parisian café frequented by France's greatest writers and philosophers, offering exceptional coffee and fine pastries in a sophisticated cultural atmosphere.",
+      "address": "Riyadh",
+      "tags": [
+        "cafe",
+        "french",
+        "luxury",
+        "cultural",
+        "iconic",
+        "coffee"
+      ],
+      "google_place_id": "ChIJ1d_MSQIDLz4RFudyTnXdnus",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6667731,
+        "lng": 46.626488099999996
+      }
+    },
+    {
+      "id": "riyadh_king_fahd_library",
+      "name_ar": "مكتبة الملك فهد الوطنية",
+      "name_en": "King Fahd National Library",
+      "category": "heritage",
+      "description_ar": "صرح ثقافي وطني يضم الملايين من المخطوطات والكتب والوثائق التاريخية، ويعد مركزاً بحثياً وثقافياً بارزاً يخدم الباحثين والمثقفين من كل أنحاء العالم.",
+      "description_en": "A national cultural landmark housing millions of manuscripts, books, and historical documents, considered a prominent research and cultural center serving researchers and intellectuals from around the world.",
+      "address": "King Fahd Road, Riyadh",
+      "tags": [
+        "library",
+        "heritage",
+        "culture",
+        "research",
+        "education",
+        "architecture"
+      ],
+      "google_place_id": "ChIJcwxaOkIDLz4RSuvOgR9WN_c",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6857915,
+        "lng": 46.6864778
+      }
+    },
+    {
+      "id": "riyadh_riyadh_sports_park",
+      "name_ar": "منتزه الرمال الرياضي",
+      "name_en": "Al Rimal Sports Park",
+      "category": "entertainment",
+      "description_ar": "منتزه رياضي ترفيهي متكامل يقدم تجارب رياضية متنوعة للأفراد والعائلات، يضم ملاعب رياضية ومسارات للمشي والجري ومرافق ترفيهية في أجواء خضراء منعشة.",
+      "description_en": "An integrated sports and recreational park offering diverse athletic experiences for individuals and families, featuring sports courts, walking and running tracks, and recreational facilities in refreshing green surroundings.",
+      "address": "Riyadh",
+      "tags": [
+        "sports",
+        "outdoor",
+        "family",
+        "walking",
+        "recreation",
+        "park"
+      ],
+      "google_place_id": "ChIJIzIQcQD5Lj4RXSGuB5GV4WU",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.9142017,
+        "lng": 46.767272299999995
+      }
+    },
+    {
+      "id": "riyadh_rawdat_alkhararah",
+      "name_ar": "منتزه روضة الخرارة",
+      "name_en": "Rawdat Al Khararah Park",
+      "category": "nature",
+      "description_ar": "منتزه طبيعي جميل يضم أشجاراً وافرة الظلال وسطحاً خضراء وينابيع مائية، يعد ملاذاً طبيعياً هادئاً للاسترخاء والاستمتاع بأجواء الطبيعة في الرياض.",
+      "description_en": "A beautiful natural park featuring lush shade trees, green expanses, and water springs, considered a peaceful natural retreat for relaxation and enjoying nature in Riyadh.",
+      "address": "Riyadh",
+      "tags": [
+        "nature",
+        "park",
+        "outdoor",
+        "family",
+        "relaxation",
+        "green"
+      ],
+      "google_place_id": "ChIJ-x1_5fYyLz4R8n6_xsBLh8w",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.411775199999997,
+        "lng": 46.2449199
+      }
+    },
+    {
+      "id": "riyadh_thadiq_festival",
+      "name_ar": "مهرجان ثادق التراثي",
+      "name_en": "Thadiq Heritage Festival",
+      "category": "heritage",
+      "description_ar": "مهرجان سنوي يحتفي بالإرث الثقافي والتراثي لمحافظة ثادق، يقدم فعاليات تراثية وفنية وفلوكلورية أصيلة تعيد إحياء الموروث الشعبي السعودي.",
+      "description_en": "An annual festival celebrating the cultural and heritage legacy of Thadiq Governorate, featuring authentic heritage, artistic, and folkloric events reviving Saudi popular heritage.",
+      "address": "Thadiq, North of Riyadh",
+      "tags": [
+        "heritage",
+        "festival",
+        "culture",
+        "traditional",
+        "seasonal",
+        "folklore"
+      ],
+      "google_place_id": "ChIJo93z9jThLj4Rmdvahjwov5k",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7336146,
+        "lng": 46.5746471
+      }
+    },
+    {
+      "id": "riyadh_north_yard",
+      "name_ar": "نورث يارد بن عود",
+      "name_en": "North Yard by Oud",
+      "category": "shopping",
+      "description_ar": "وجهة تسوق متميزة تجمع بين المتاجر الفريدة ومحلات الحرف اليدوية والمقاهي المتخصصة في بيئة مفتوحة تعزز ثقافة الاستمتاع بالتسوق كتجربة متكاملة.",
+      "description_en": "A distinctive shopping destination combining unique stores, handicraft shops, and specialized cafés in an open environment that enhances the culture of enjoying shopping as an integrated experience.",
+      "address": "Riyadh",
+      "tags": [
+        "shopping",
+        "artisan",
+        "cafes",
+        "outdoor",
+        "lifestyle",
+        "unique"
+      ],
+      "google_place_id": "ChIJlePLLE7hLj4Rel5u2mCIHYM",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7842582,
+        "lng": 46.591262199999996
+      }
+    },
+    {
+      "id": "riyadh_house_of_hype",
+      "name_ar": "هاوس أوف هايب",
+      "name_en": "House of Hype",
+      "category": "entertainment",
+      "description_ar": "تجربة ترفيهية غامرة مستوحاة من عالم ألعاب الفيديو والموسيقى والموضة ووسائل التواصل الاجتماعي، تقدم أكثر من 50 تجربة فريدة في مكان واحد.",
+      "description_en": "An immersive entertainment experience inspired by the world of video games, music, fashion, and social media, offering over 50 unique experiences in one place.",
+      "address": "Boulevard City, Riyadh",
+      "tags": [
+        "entertainment",
+        "immersive",
+        "gaming",
+        "music",
+        "fashion",
+        "instagram"
+      ],
+      "google_place_id": "ChIJKXeB1_rjLj4RkC6Lo_XYuRk",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7678613,
+        "lng": 46.60437770000001
+      }
+    },
+    {
+      "id": "riyadh_roshan_front",
+      "name_ar": "واجهة روشن",
+      "name_en": "Roshan Front",
+      "category": "shopping",
+      "description_ar": "وجهة تسوق وترفيه متكاملة ومتميزة تجمع بين أحدث العلامات التجارية ومطاعم متنوعة ومقاهٍ راقية في بيئة معمارية أنيقة وعصرية.",
+      "description_en": "An integrated and distinctive shopping and entertainment destination combining the latest brands, diverse restaurants, and upscale cafés in an elegant and modern architectural environment.",
+      "address": "Riyadh",
+      "tags": [
+        "shopping",
+        "dining",
+        "cafes",
+        "luxury",
+        "modern",
+        "lifestyle"
+      ],
+      "google_place_id": "ChIJrVtg__X7Lj4RtLz4nFSoYR4",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.8413865,
+        "lng": 46.733257599999995
+      }
+    },
+    {
+      "id": "riyadh_riyadh_oasis_foodsphere",
+      "name_ar": "واحات الرياض - فودسفير",
+      "name_en": "Riyadh Oasis – Foodsphere",
+      "category": "entertainment",
+      "description_ar": "وجهة ترفيهية وغذائية متميزة تضم تجمعاً فريداً من المطاعم والمقاهي العالمية في مكان واحد، تقدم تجربة طعام استثنائية في أجواء احتفالية.",
+      "description_en": "A distinctive entertainment and food destination housing a unique collection of global restaurants and cafés in one place, offering an exceptional dining experience in a festive atmosphere.",
+      "address": "Riyadh",
+      "tags": [
+        "entertainment",
+        "food",
+        "dining",
+        "cafes",
+        "family",
+        "events"
+      ],
+      "google_place_id": "ChIJJw-MbAADLz4R7JmGKh2FZAQ",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7041143,
+        "lng": 46.700110099999996
+      }
+    },
+    {
+      "id": "riyadh_wadi_namar",
+      "name_ar": "وادي نمار",
+      "name_en": "Wadi Namar",
+      "category": "nature",
+      "description_ar": "وادٍ طبيعي ساحر في غرب الرياض يضم بحيرة اصطناعية جميلة وشلالات خلابة ومسارات للمشي بين الحدائق الخضراء، يعد من أجمل المتنفسات الطبيعية في العاصمة.",
+      "description_en": "A captivating natural valley in west Riyadh featuring a beautiful artificial lake, scenic waterfalls, and walking paths amid green gardens, considered one of the capital's most beautiful natural escapes.",
+      "address": "West Riyadh",
+      "tags": [
+        "nature",
+        "park",
+        "lake",
+        "waterfall",
+        "family",
+        "walking",
+        "outdoor"
+      ],
+      "google_place_id": "ChIJI901ttwPLz4R9OEbBziI7zw",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.5719945,
+        "lng": 46.6797341
+      }
+    },
+    {
+      "id": "riyadh_u_walk",
+      "name_ar": "يو ووك",
+      "name_en": "U Walk",
+      "category": "shopping",
+      "description_ar": "وجهة تسوق مفتوحة على الهواء تجمع بين المتاجر والمطاعم والمقاهي في ممشى تجاري راقٍ يوفر تجربة تسوق ممتعة في أجواء خارجية منعشة.",
+      "description_en": "An open-air shopping destination combining stores, restaurants, and cafés in an upscale commercial walkway offering an enjoyable shopping experience in refreshing outdoor surroundings.",
+      "address": "Riyadh",
+      "tags": [
+        "shopping",
+        "outdoor",
+        "dining",
+        "cafes",
+        "walkway",
+        "lifestyle"
+      ],
+      "google_place_id": "ChIJeWqVbWPiLj4Rlgc6LjYA2ao",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.7363336,
+        "lng": 46.6315963
+      }
+    },
+    {
+      "id": "riyadh_via_riyadh",
+      "name_ar": "ڤيا رياض",
+      "name_en": "VIA Riyadh",
+      "category": "shopping",
+      "description_ar": "أرقى وجهات التسوق في الرياض، تضم أيقونات الموضة العالمية وأخر الماركات العالمية وأرقى المطاعم والفنادق في مجمع معماري استثنائي يعيد تعريف مفهوم المخيلة.",
+      "description_en": "Riyadh's most prestigious shopping destination, housing global fashion icons, the world's most luxurious brands, and the finest restaurants and hotels in an exceptional architectural complex that redefines the concept of luxury.",
+      "address": "South Riyadh",
+      "tags": [
+        "shopping",
+        "luxury",
+        "fashion",
+        "fine_dining",
+        "iconic",
+        "upscale"
+      ],
+      "google_place_id": "ChIJn7nBtyUdLz4R-65OmmUX_Wk",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": false,
+      "kid_friendly": false,
+      "wheelchair_accessible": true,
+      "coordinates": {
+        "lat": 24.6670649,
+        "lng": 46.6263991
+      }
+    },
+    {
+      "id": "riyadh_aquarabia",
+      "name_ar": "أكواربيا",
+      "name_en": "Aquarabia",
+      "category": "entertainment",
+      "description_ar": "أكبر وأفخر حديقة مائية في المملكة العربية السعودية تقع في مدينة القدية، تضم ألعابها مائية مثيرة وزحاليق ضخمة وتجارب مائية متنوعة تناسب جميع الأعمار في أجواء ترفيهية استثنائية.",
+      "description_en": "The largest and most spectacular water park in Saudi Arabia located in Qiddiya City, featuring thrilling water rides, giant slides, and diverse aquatic experiences suitable for all ages in an exceptional entertainment atmosphere.",
+      "address": "Qiddiya City, Riyadh",
+      "tags": [
+        "entertainment",
+        "water_park",
+        "family",
+        "kids",
+        "outdoor",
+        "thrill"
+      ],
+      "google_place_id": "ChIJl1ZsDwApLz4Rr5BAAA_tzb4",
+      "source": "روح السعودية / Visit Saudi",
+      "is_outdoor": true,
+      "kid_friendly": true,
+      "wheelchair_accessible": false,
+      "coordinates": {
+        "lat": 24.586533,
+        "lng": 46.3253911
+      }
+    }
+  ]
+}
